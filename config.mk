@@ -10,13 +10,13 @@ SYSV_LOC = /etc/init.d
 # systemd service
 SYSD_LOC = /etc/systemd/system
 # binaries
-BIN_LOC = $(DESTDIR)$(PREFIX)/bin
+BIN_LOC = $(PREFIX)/bin
 # system binaries
-SBIN_LOC = $(DESTDIR)$(PREFIX)/sbin
+SBIN_LOC = $(PREFIX)/sbin
 # manpage
-MAN_LOC = $(DESTDIR)$(MANPREFIX)/man1
+MAN_LOC = $(MANPREFIX)/man1
 # examples
-EXAMP_LOC = $(DESTDIR)$(EGPREFIX)
+EXAMP_LOC = $(EGPREFIX)
 
 # sysvinit scripts available
 RAW_SYSV = acpufreq.is
